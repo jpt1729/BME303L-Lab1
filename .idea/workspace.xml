@@ -4,16 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="60eac7d1-9551-4cda-817e-e7c648282404" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/BME303_Lab1_JohnTanAristy.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BME303_Lab1_JohnTanAristy.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BME303_Lab1_P3_JohnTanAristy.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BME303_Lab1_P4_JohnTanAristy.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BME303_Lab1_P5_JohnTanAristy.py" afterDir="false" />
+    <list default="true" id="60eac7d1-9551-4cda-817e-e7c648282404" name="Changes" comment="finished">
+      <change afterPath="$PROJECT_DIR$/BME303_Lab1_JohnTanAristy.docx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/BME303_Lab1_JohnTanAristy.py" beforeDir="false" afterPath="$PROJECT_DIR$/BME303_Lab1_JohnTanAristy.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/BME303_Lab1_P3_JohnTanAristy.py" beforeDir="false" afterPath="$PROJECT_DIR$/BME303_Lab1_P3_JohnTanAristy.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/BME303_Lab1_P5_JohnTanAristy.py" beforeDir="false" afterPath="$PROJECT_DIR$/BME303_Lab1_P5_JohnTanAristy.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,29 +26,46 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;jpt1729&quot;
+  }
+}</component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="883e8f06-96af-47b7-a31f-d1ddee0e4c2d" />
+  </component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/jpt1729/BME303L-Lab1.git&quot;,
+    &quot;accountId&quot;: &quot;883e8f06-96af-47b7-a31f-d1ddee0e4c2d&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
   <component name="ProjectId" id="32Q2ch8fns3kqmtNVdq6cb0JIQV" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.BME303_Lab1_P3_JohnTanAristy.executor": "Run",
-    "Python.BME303_Lab1_P4_JohnTanAristy.executor": "Run",
-    "Python.BME303_Lab1_P5_JohnTanAristy.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "dart.analysis.tool.window.visible": "false",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/Users/chert/PycharmProjects/BME303_Lab1_JohnTanAristy",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.BME303_Lab1_JohnTanAristy.executor&quot;: &quot;Run&quot;,
+    &quot;Python.BME303_Lab1_P3_JohnTanAristy.executor&quot;: &quot;Run&quot;,
+    &quot;Python.BME303_Lab1_P4_JohnTanAristy.executor&quot;: &quot;Run&quot;,
+    &quot;Python.BME303_Lab1_P5_JohnTanAristy.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/chert/PycharmProjects/BME303_Lab1_JohnTanAristy&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\chert\PycharmProjects\BME303_Lab1_JohnTanAristy" />
@@ -73,6 +86,15 @@
       <option name="presentableId" value="Default" />
       <updated>1757338556554</updated>
     </task>
+    <task id="LOCAL-00001" summary="finished">
+      <option name="closed" value="true" />
+      <created>1757344061669</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1757344061669</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -85,5 +107,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="finished" />
+    <option name="LAST_COMMIT_MESSAGE" value="finished" />
   </component>
 </project>

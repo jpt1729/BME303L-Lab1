@@ -1,9 +1,6 @@
-height = int(input('Enter your height in in: '))
-weight = int(input('Enter your weight in lbs: '))
+height = int(input('Enter your height in inches: '))
+weight = int(input('Enter your weight in pounds: '))
 
-height_m = height/39.37
-weight_kgs = weight/2.205
-
-print(f"Height: {height}")
-print(f"Weight: {weight}")
-print(f"BMI: {round(weight_kgs/(height_m**2), 1)}")
+print(f"Height: {height} inches")
+print(f"Weight: {weight} pounds")
+print(f"BMI: {int(weight/(height**2)*703)}")
